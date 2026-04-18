@@ -1,0 +1,50 @@
+const result = await createArtifact({
+    artifactType: "react-vite",
+    slug: "coffee-shop",
+    previewPath: "/",
+    title: "Coffee Shop"
+});
+console.log(JSON.stringify(result));
+Executed action
+await startAsyncSubagent({
+    task: `Build a complete, beautiful coffee shop website called "Brewed Awakening." This is a single-page app — no backend needed.
+Product identity: A warm, neighborhood coffee shop that feels like your favorite corner of the world — the smell of fresh espresso, sunlight through vintage windows, the sound of a grinder and soft jazz. It's a place where regulars know each other's names.
+This should feel like stepping into that shop: warm, unhurried, inviting. Like worn wood, amber light, and handwritten chalkboard menus.
+Build a full, rich single-page experience with 6-8 sections — you decide what they are. The page must include:
+- A homepage/hero area
+- A services/menu section showcasing what they offer (coffees, pastries, catering, etc.)
+- A contact section with address, hours, and a contact form
+Use tasteful scroll animations and smooth transitions. Generate images using generate_image for the hero and any product/ambiance shots — make them look warm and inviting.
+Do not use emojis anywhere in the UI.
+You are capable of extraordinary creative work. Don't hold back. Real people will land on this page and decide in 3 seconds if this is their kind of place. Make those 3 seconds count — safe is forgettable. Give this page a soul.`,
+    specialization: "DESIGN",
+    relevantFiles: [
+        "artifacts/coffee-shop/src/index.css",
+        "artifacts/coffee-shop/src/App.tsx",
+        "artifacts/coffee-shop/package.json",
+        ".local/skills/react-vite/references/frontend_general_rules.md"
+    ]
+});
+console.log("Design subagent launched");
+The design subagent is now working on the full coffee shop website. Let me wait for it to complete.
+
+Waited 1 minute 57 seconds for background jobs to complete
+The site is built. Let me start the workflow and present it.
+
+The coffee shop website looks stunning! Now let me present it to you.
+
+Executed action
+Your "Brewed Awakening" coffee shop website is live and looking beautiful! Here's what was built:
+
+Hero section — a full-screen, atmospheric shot of the shop interior with the tagline "Slow down. Sip deeply." and smooth call-to-action buttons
+About section — tells the shop's story with a close-up espresso image
+Menu section — a tabbed interface covering Coffee & Espresso, Fresh Pastries, and House Specials with elegant pricing
+Ambiance section — a visual mood piece with a cozy seating image and a quote
+Contact section — address, hours, and a fully styled contact form for inquiries and catering requests
+Footer — clean and branded
+The design uses warm amber tones, rich browns, serif headings, and tasteful scroll animations to give it that cozy neighborhood café feel. All imagery was custom-generated to match the vibe.
+
+Republish
+Saravanan published 5 minutes ago
+await presentArtifact({ artifactId: "artifacts/coffee-shop" });
+await suggestDeploy();
